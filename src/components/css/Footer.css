@@ -1,0 +1,8 @@
+.footer {
+  text-align: center;      /* Centriranje teksta */
+  padding: 20px 0;         /* Razmak gore i dole */
+  margin-top: 40px;        /* Razmak od liste kartica */
+  border-top: 1px solid #ccc; /* Opciona linija iznad footera */
+  color: #555;             /* Boja teksta */
+  width: 100%;             /* Širina preko celog ekrana */
+}

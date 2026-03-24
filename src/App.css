@@ -1,0 +1,104 @@
+/* OSNOVNI STIL - Tvoj originalni dizajn */
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+  padding: 40px;
+}
+
+.container {
+  max-width: 1000px; /* Povećano da bi više kartica stalo u red */
+  margin: auto;
+}
+
+/* FORMA */
+form {
+  max-width: 500px;
+  margin: 0 auto 40px auto; /* Centrirana forma sa razmakom ispod */
+}
+
+form input, form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* DUGMIĆI (Standardni plavi) */
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-right: 10px; /* Razmak između dugmića */
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* LISTA I KARTICE - Ređanje jedna pored druge */
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 280px; /* Fiksna širina kartice */
+  text-align: left;
+}
+
+/* POSEBNA BOJA ZA DELETE DUGME */
+.btn-delete {
+  background: #e74c3c !important;
+}
+
+/* MODAL - ZATAMNJENJE I OBAVEŠTENJE */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75); /* Tamnija prozirna pozadina */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Izdužena horizontalna kartica obaveštenja */
+.modal-content {
+  background: white;
+  padding: 25px 60px; /* Manji vertikalni, veći horizontalni prostor */
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  max-width: 650px; /* Horizontalno šira */
+  width: 85%;
+}
+
+.modal-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* Razmak između "Da" i "Odustani" */
+}
+
+.btn-confirm {
+  background: #e74c3c !important;
+}
+
+.btn-cancel {
+  background: #95a5a6 !important;
+}
